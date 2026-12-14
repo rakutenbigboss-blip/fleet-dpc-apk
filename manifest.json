@@ -5,8 +5,8 @@
                      "sha256":  "0942a0eefcdc3269f52afe94365db0a333ec3b0b1d6ee7e3391b1c34a47048df"
                  },
     "tkliteauto":  {
-                       "versionCode":  68,
+                       "versionCode":  70,
                        "url":  "https://raw.githubusercontent.com/rakutenbigboss-blip/fleet-dpc-apk/main/tkliteauto.apk",
-                       "sha256":  "15e29ec2c81727218e056292ace5bc9f616cc025c17b1e34ee60798271b4efd5"
+                       "sha256":  "5bf119b96a8036078e6c1940bb8358060eede6e165453ec884ed9b5970481c07"
                    }
 }
