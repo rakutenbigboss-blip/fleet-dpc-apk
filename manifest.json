@@ -5,13 +5,13 @@
     "sha256": "dd622a369dd50ba83ce97f87f58bb47222bb04e058a4baea693cd2bf25daaf28"
   },
   "tkliteauto": {
-    "versionCode": 167,
+    "versionCode": 169,
     "url": "https://raw.githubusercontent.com/rakutenbigboss-blip/fleet-dpc-apk/main/tkliteauto.apk",
-    "sha256": "b4274831d86e49b766470ea2504503cdacf3d69db5f5b2be0b778e46cb61fc68"
+    "sha256": "c304326e4e9806b5b01565ebd6a31fd63ce075d0b4f4343324b815eda63d6e85"
   },
   "boss": {
-    "versionCode": 38,
+    "versionCode": 39,
     "url": "https://raw.githubusercontent.com/rakutenbigboss-blip/fleet-dpc-apk/main/boss.apk",
-    "sha256": "1537f9261bb00b299741fafb1907ab30f7621994f1ea9b18887addabd3729caf"
+    "sha256": "ac76e0917d89294cffbe92b9591577f5ea0c289851a54faee960cdee6f915edb"
   }
 }
