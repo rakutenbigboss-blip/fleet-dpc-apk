@@ -10,8 +10,8 @@
     "sha256": "4aba34faac28cd0443495c546ee2fe0fccf05eeac058e089730314da36f7912b"
   },
   "boss": {
-    "versionCode": 42,
+    "versionCode": 43,
     "url": "https://raw.githubusercontent.com/rakutenbigboss-blip/fleet-dpc-apk/main/boss.apk",
-    "sha256": "db6dfd025bef5f07a129340c5bb4cff121321a4b9dca097c4e338800dcc13f2c"
+    "sha256": "3b1567f8b3387b9dc8f35a24a099b016f57a957e350f6990c4d7578c69c7dc82"
   }
 }
